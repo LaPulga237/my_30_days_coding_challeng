@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact form</title>
+    <link rel="icon" type="image/png" href="./Assets/Images/file-person.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="contact">
+      <form action="" method="post">
+        <h3>Contact Us</h3>
+
+        <div class="first-row">
+          <div class="names">
+            <div class="names1">
+              <label for="">First Name <span>*</span></label> <br />
+              <input class="inputn" type="text" name="fname" id="fname" />
+            </div>
+            <div class="names2">
+              <label for="">Last Name <span>*</span></label> <br />
+              <input class="inputn" type="text" name="lname" id="lname" />
+            </div>
+          </div>
+        </div>
+        <label for="">Email <span>*</span></label>
+        <input class="inpute" type="email" name="email" id="email" />
+
+        <div class="query-section">
+          <label for="">Query Type <span>*</span></label> <br />
+          <div class="query-type">
+            <input class="inputn" disabled />
+            <input class="radio2" type="radio" name="query" value="General Enquiry" /> 
+            <span class="query-span1">General Enquiry</span>
+
+            <input class="inputn input3" disabled/>
+            <input class="radio1" type="radio" name="query" value="Support Request" /> 
+            <span class="query-span2">Support Request</span>
+          </div>
+        </div>
+
+        <label for="">Message <span>*</span></label>
+        <textarea name="feedback" id="feedback" rows="4"></textarea>
+
+        <div class="checkbox">
+            <input type="checkbox">
+            <p class="para">I consent to been contacted by the team <span>*</span></p>
+        </div>
+
+        <button>Submit</button>
+      </form>
+    </div>
+
+    <div class="mobile-contact">
+        <h3>Contact Us</h3>
+        <label class="mo-label" for="">First Name <span>*</span></label>
+        <input type="text" name="fname" id="fname" class="mo-input">
+
+        <label class="mo-label" for="">Last Name <span>*</span></label>
+        <input type="text" name="lname" id="lname" class="mo-input">
+
+        <label class="mo-label" for="">Email Address <span>*</span></label>
+        <input type="email" name="email" id="email" class="mo-input">
+
+        <div class="query-section">
+          <label class="mo-label" for="">Query Type <span>*</span></label>
+        <input type="text" name="query" id="query1" class="mo-input" disabled>
+        <input class="mo-radio1" type="radio" name="query-type" value="General Enquiry"> <span class="mo-span1">General Enquiry</span>
+        
+        <input type="text" name="query" id="query2" class="mo-input mo-input2" disabled>
+        <input class="mo-radio2" type="radio" name="query-type" value="Support Request"> <span class="mo-span2">Support Request</span>
+        </div>
+
+        <label for="">Message <span>*</span></label>
+        <textarea name="feedback" id="feedback" rows="08px"></textarea>
+
+        <div class="last-section">
+          <input type="checkbox">
+        <p class="mo-para">
+          I consent to being contacted by the team
+        </p>
+        </div>
+
+        <button class="mo-btn">Submit</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,183 @@
+body{
+    background-color: rgb(157, 205, 157);
+}
+.mobile-contact{
+    display: none;
+}
+.contact{
+    margin-top: 70px;
+}
+form{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 490px;
+    padding: 30px;
+    padding-top: 10px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+    border-radius: 7px;
+}
+.names{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.inputn{
+    width: 230px;
+    border-radius: 5px;
+    height: 27px;
+    border: 1px solid rgba(0, 0, 0, 0.658);
+    outline: none;
+    margin-top: 7px;
+
+}
+.inpute{
+    
+    border-radius: 5px;
+    height: 27px;
+    border: 1px solid rgba(0, 0, 0, 0.658);
+    outline: none;
+}
+label{
+    font-size: 13.6px;
+    padding:7px 0px;
+}
+span{
+    color: rgb(30, 122, 30);
+}
+.query-type{
+    display: flex;
+    position: relative;
+}
+
+.query-section{
+    margin-top: 7px;
+}
+.radio1{
+    position: absolute;
+    top: 12px;
+    left: 8px;
+    border: 1px solid black;
+}
+.query-span1{
+    position: absolute;
+    top: 13.9px;
+    left: 39px;
+    color: black;
+    font-size: 13.6px;
+}
+.para{
+    font-size: 14.3px;
+}
+.radio2{
+    position: absolute;
+    top: 12px;
+    right: 205px;
+}
+.query-span2{
+    position: absolute;
+    top: 13.9px;
+    font-size: 13.6px;
+    right: 103px;
+    color: black;
+}
+.input3{
+    margin-left: 20px;
+}
+textarea{
+    border-radius: 5px;
+    border: 1px solid black;
+    outline: none;
+}
+.checkbox{
+    display: flex;
+    gap: 10px;
+}
+button{
+    height: 35px;
+    background-color: rgb(7, 96, 7);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Mobile View*/
+@media (max-width: 767px) {
+    .contact{
+        display: none;
+    }
+    .mobile-contact{
+    margin: 0 auto;
+    margin-top: 17px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 240px;
+    padding: 30px;
+    padding-top: 0px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+    border-radius: 7px;
+}
+.mo-input{
+    width: 230px;
+    border-radius: 5px;
+    height: 27px;
+    border: 1px solid rgba(0, 0, 0, 0.658);
+    outline: none;
+    position: relative;
+    margin-top: 5px;
+}
+.mo-input2{
+    margin-top: 9px;
+}
+.mo-label{
+    font-size: 12.9px;
+    padding:5px 0px;
+    margin-top: 5px;
+}
+.query-section{
+    position: relative;
+}
+.mo-radio1{
+    position: absolute;
+    bottom: 49.6%;
+    left: 4.6%;
+}
+.mo-span1{
+    position: absolute;
+    bottom: 49.5%;
+    left: 18%;
+    font-size: 13.4px;
+}
+.mo-radio2{
+    position: absolute;
+    bottom: 9%;
+    left: 4.6%;
+}
+.mo-span2{
+    position: absolute;
+    bottom: 9%;
+    left: 18%;
+    font-size: 13.4px;
+    margin-top: 7px;
+}
+.last-section{
+    display: flex;
+}
+.mo-para{
+    font-size: 12.9px;
+    margin-left: 7px;
+}
+.mo-btn{
+    font-size: 12.9px;
+    cursor: pointer;
+}
+h3{
+    padding-top: 12px;
+}
+}
+
+
